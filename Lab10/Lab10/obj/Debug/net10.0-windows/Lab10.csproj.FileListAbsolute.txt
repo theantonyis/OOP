@@ -1,0 +1,14 @@
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\bin\Debug\net10.0-windows\Lab10.exe
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\bin\Debug\net10.0-windows\Lab10.deps.json
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\bin\Debug\net10.0-windows\Lab10.runtimeconfig.json
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\bin\Debug\net10.0-windows\Lab10.dll
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\bin\Debug\net10.0-windows\Lab10.pdb
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.AssemblyInfoInputs.cache
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.AssemblyInfo.cs
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.csproj.CoreCompileInputs.cache
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.dll
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\refint\Lab10.dll
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.pdb
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\Lab10.genruntimeconfig.cache
+C:\Users\kosta\RiderProjects\OOP\Lab10\Lab10\obj\Debug\net10.0-windows\ref\Lab10.dll

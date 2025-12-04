@@ -1,0 +1,20 @@
+[
+  {
+    "Number": 10,
+    "Area": 11,
+    "Rooms": 1,
+    "ElectricityUsage": 120
+  },
+  {
+    "Number": 11,
+    "Area": 40,
+    "Rooms": 3,
+    "ElectricityUsage": 350
+  },
+  {
+    "Number": 12,
+    "Area": 36,
+    "Rooms": 2,
+    "ElectricityUsage": 250
+  }
+]

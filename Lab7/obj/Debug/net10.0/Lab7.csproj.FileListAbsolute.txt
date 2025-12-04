@@ -1,0 +1,14 @@
+C:\Users\kosta\RiderProjects\OOP\Lab7\bin\Debug\net10.0\Lab7.exe
+C:\Users\kosta\RiderProjects\OOP\Lab7\bin\Debug\net10.0\Lab7.deps.json
+C:\Users\kosta\RiderProjects\OOP\Lab7\bin\Debug\net10.0\Lab7.runtimeconfig.json
+C:\Users\kosta\RiderProjects\OOP\Lab7\bin\Debug\net10.0\Lab7.dll
+C:\Users\kosta\RiderProjects\OOP\Lab7\bin\Debug\net10.0\Lab7.pdb
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.AssemblyInfoInputs.cache
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.AssemblyInfo.cs
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.csproj.CoreCompileInputs.cache
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.dll
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\refint\Lab7.dll
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.pdb
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\Lab7.genruntimeconfig.cache
+C:\Users\kosta\RiderProjects\OOP\Lab7\obj\Debug\net10.0\ref\Lab7.dll
